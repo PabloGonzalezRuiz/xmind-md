@@ -1,5 +1,10 @@
 # Prompt maestro de reconstrucción y continuidad — XMind MD
 
+## Dirección coordinada · TS-CORE · 02-12-2026
+
+El motor TypeScript es la dirección preferente del desarrollo. Python conserva su implementación y actúa como referencia PMD y fuente de conformidad, especialmente la rama architecture/pmd-ir-roadmap (PMD 1.0, IR 1.1). [Hoja de ruta coordinada](https://github.com/PabloGonzalezRuiz/xmind-md-ts/blob/73d445fbb9cf59698065ff3105b654c6ad933d2f/docs/ts-core-roadmap.md) y [laboratorio XMind](https://github.com/PabloGonzalezRuiz/xmind-md-ts/tree/73d445fbb9cf59698065ff3105b654c6ad933d2f/docs/research/xmind). Orden: TS-CORE-01 investigación, 02 CI, 03 reutilización AstroXmind, 04 portar parser PMD Python, 05 núcleo/CLI, 06 códec nativo, 07 conformidad, 08 integración. No iniciar nuevos desarrollos duplicados ni modificar gramática/IR Python sin necesidad aprobada. Conservar código, ramas, releases, corpus y evidencias; no fusionar ramas. Las prioridades históricas inferiores quedan como registro de su estado, subordinadas a esta coordinación. Próximo trabajo de Python en TS-CORE-04 y 07 como referencia, no reescritura automática.
+
+
 > **Documento autónomo para iniciar el trabajo desde cero con otra IA.** Está redactado como instrucciones de proyecto, no presupone acceso a conversaciones anteriores. Antes de ejecutar cualquier cambio, la IA debe verificar el estado real del repositorio y reconciliar este documento con el código, las pruebas y `docs/development-status.md`.
 
 ## PROMPT
